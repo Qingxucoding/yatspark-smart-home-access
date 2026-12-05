@@ -2,13 +2,47 @@
 
 YatSpark 是一个面向合住场景的多用户设备权限原型。管理员可以按用户和设备配置权限，普通用户从各自的工作台查看可用权限。项目展示了从需求、交互原型到后端实现和多角色演示的过程。
 
-## 我的贡献
+## 个人职责
 
-- 梳理管理员与普通用户的职责、设备权限配置和日志查看场景，与组员共同编写软件设计书，协调设计文档和阶段进度。
-- 确定整体界面风格，独立设计 21 个以上小程序界面，覆盖登录注册、分角色工作台、权限配置、设备控制和日志查看，并梳理各页面的跳转与反馈状态。
-- 输出交互逻辑和组件规范，参与前后端对接，将角色可见范围、权限编辑规则和异常反馈落实到界面设计中。
+- **拆解角色权限与操作流程。** 按管理员与普通用户梳理设备配置、权限查看和日志查询的操作范围，将页面入口、可编辑项和跳转规则写入软件设计书，供开发和验收使用。
+- **设计界面原型与交互规范。** 统一小程序的视觉样式和组件规范，独立完成 21 个以上界面的视觉设计，覆盖登录注册、分角色工作台、权限模板、设备控制和历史记录，并设计表单、权限提示及操作反馈。
+- **参与前端页面开发与后端接口适配测试。** 核对页面提交字段、接口返回和页面反馈，检查不同角色登录后的页面入口，以及权限修改后的界面状态。
 
-![设置页、管理员工作台和普通用户工作台的设计对照](documents/image/软件设计书/dashboard.png)
+## 小程序界面展示
+
+从原型与设计稿中整理了 25 个界面及交互状态，按业务流程分为 8 组。点击图片可查看大图。[完整 UI 矢量原型](documents/YatSpark%20UI设计矢量图.pdf)
+
+### 登录与注册
+
+[![登录页与注册表单](documents/image/ui-gallery/01-authentication.png)](documents/image/ui-gallery/01-authentication.png)
+
+### 角色工作台与账号设置
+
+[![管理员与普通用户的工作台及账号设置](documents/image/ui-gallery/02-role-workspaces.png)](documents/image/ui-gallery/02-role-workspaces.png)
+
+### 用户管理与角色授权
+
+[![管理员用户管理、普通用户成员查看及角色编辑](documents/image/ui-gallery/03-user-permissions.png)](documents/image/ui-gallery/03-user-permissions.png)
+
+### 权限模板
+
+[![模板列表、新增与编辑，以及普通用户的只读预览](documents/image/ui-gallery/04-permission-templates.png)](documents/image/ui-gallery/04-permission-templates.png)
+
+### 设备管理与权限设置
+
+[![设备权限查看、设备管理、编辑与操作权限设置](documents/image/ui-gallery/05-device-permissions.png)](documents/image/ui-gallery/05-device-permissions.png)
+
+### 设备控制
+
+[![设备列表及门锁、灯光和空调控制](documents/image/ui-gallery/06-device-controls.png)](documents/image/ui-gallery/06-device-controls.png)
+
+### 通知与权限申请
+
+[![消息列表、权限申请详情和公告详情](documents/image/ui-gallery/07-notifications.png)](documents/image/ui-gallery/07-notifications.png)
+
+### 申请与使用记录
+
+[![权限申请记录与设备使用记录](documents/image/ui-gallery/08-history.png)](documents/image/ui-gallery/08-history.png)
 
 ## 查看设计与演示
 
